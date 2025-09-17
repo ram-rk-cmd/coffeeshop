@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Roasters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <section class="container">
+            <div class="logo">Coffee Roasters</div>
+            <nav>
+                <a href="#hero">Home</a>
+                <a href="#branches">Branches</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </section>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h1>Where Every Cup is a Perfect Blend.</h1>
+                <p>
+                    Welcome to Coffee Roasters! We are passionate about sourcing the finest beans from around the world and roasting them to perfection. Join us for an unforgettable coffee experience.
+                </p>
+                <a href="#branches" class="cta-button">Find a Branch Near You</a>
+            </div>
+            <div class="hero-image">
+                <img src="hero.jpeg" alt="A beautifully prepared cup of latte art coffee">
+            </div>
+        </div>
+    </section>
+
+    <section id="branches">
+        <div class="container">
+            <h2>Our Branches</h2>
+            <div class="branches-container" id="branches-container">
+                </div>
+        </div>
+    </section>
+    
+    <section id="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <p>"The best espresso I've had in Bengaluru! The atmosphere in the Koramangala branch is so welcoming and perfect for working."</p>
+                    <span>- Ananya Sharma</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Coffee Roasters is my go-to spot. The quality is always consistent, and the staff is incredibly friendly and knowledgeable."</p>
+                    <span>- Rohan Patel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Have questions or want to partner with us? Send us a message!</p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer>
+        <section class="container">
+            <p>© 2025 Coffee Roasters. All Rights Reserved.</p>
+        </section>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
